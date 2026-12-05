@@ -6,7 +6,7 @@
 
 ---
 
-## 🚀 Skills
+## Skills
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,selenium,postman,c,js,html,css,react,php,mysql,spring,tailwind,latex,autocad"/>
@@ -76,7 +76,7 @@
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
 
@@ -109,7 +109,7 @@
 
 
 
-## 💡 About Me
+## About Me
 
 Computer Science and Engineering Graduate with hands-on experience in Software Quality Assurance (SQA) and Full Stack Development. Skilled in manual testing, test case design, bug tracking, API testing, and UI/UX validation with practical knowledge of Selenium WebDriver, Pytest, Postman, and JMeter. Experienced in building responsive and scalable web applications using React, Next.js, JavaScript, Node.js, and modern frontend technologies.
 <br>
@@ -118,9 +118,9 @@ Strong understanding of Software Development Life Cycle (SDLC) and Software Test
 
 ---
 
-## 📫 Contact Me
+## Contact Me
 
-- 📧 **Email:** [sanjid.sa191@gmail.com](mailto:sanjid.sa191@gmail.com)
+- **Email:** [sanjid.sa191@gmail.com](mailto:sanjid.sa191@gmail.com)
 
 ---
 
