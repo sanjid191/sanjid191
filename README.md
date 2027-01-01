@@ -3,8 +3,6 @@
 <h3 align="center">Focus Areas: <b>Full Stack Developer</b> || <b>Software Quality Assurance (SQA) </b>
 <h3 align="center"> Portfolio Website: <a href="https://sanjidahmmed.netlify.app/">https://sanjidahmmed.netlify.app/</a> </h3>
 
-
-
 ---
 
 ## Skills
